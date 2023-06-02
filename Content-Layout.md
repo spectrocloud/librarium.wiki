@@ -11,7 +11,7 @@ Before you contribute, take some time and become familiar with the content type 
 
 [Troubleshooting Layout](#troubleshooting-layout)
 
-[Tutorial Layout](#how-to-layout)
+[Tutorial Layout](#tutorial-layout)
 
 
 ## How to Layout
