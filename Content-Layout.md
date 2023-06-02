@@ -5,7 +5,7 @@ Before you contribute, take some time and become familiar with the content type 
 
 # Table of Contents
 
-[How to Layout](#how-to-layout)
+[How to Layout](https://github.com/spectrocloud/librarium/wiki/How-to-Layout)
 
 [Packs Layout](#packs-layout)
 
