@@ -46,7 +46,7 @@ A troubleshooting guide is a well-organized collection of guidelines that offer 
 
 Learn how to structure a troubleshooting guide by reviewing the [Troubleshooting Layout](https://github.com/spectrocloud/librarium/wiki/Troubleshooting-Layout) page.
 
-## Tutorial Layout 
+## [Tutorial Layout](https://github.com/spectrocloud/librarium/wiki/Tutorial-Layout)
 
 A tutorial guides the users through a series of actions or steps. Unlike a how-to guide, a tutorial often provides a starter code and focuses on explaining the why and how.  A tutorial should provide clear instructions and guide the user in learning new skills and completing the milestones established for the tutorial. 
 
