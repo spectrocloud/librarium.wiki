@@ -14,7 +14,7 @@ Before you contribute, take some time and become familiar with the content type 
 [Tutorial Layout](#how-to-layout)
 
 
-## [How to Layout](https://github.com/spectrocloud/librarium/wiki/How-to-Layout) 
+## How to Layout
 
 How-to guides help users perform a particular task or set of actions. A well-written how-to guide provides the following benefits:
 
