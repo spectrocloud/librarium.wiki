@@ -11,7 +11,7 @@ Before you contribute, take some time and become familiar with the content type 
 
 [Troubleshooting Layout](#troubleshooting-layout)
 
-[Tutorial Layout](https://github.com/spectrocloud/librarium/wiki/Content-Layout#how-to-layout)
+[Tutorial Layout](#how-to-layout)
 
 
 ## [How to Layout](https://github.com/spectrocloud/librarium/wiki/How-to-Layout) 
