@@ -39,10 +39,10 @@ N. Action N
 ```
 
 > :warning: If you find yourself in a situation where you have multiple smaller how-to’s in a single page, then reduce the heading sizes by one for all other headings except the title. Example: <br />
-> <# Open a Jar> <br />
-> <## ….> <br />
-> <# Remove a Jar> <br />
-> <## ….> <br />
+> <## Open a Jar> <br />
+> <### ….> <br />
+> <## Remove a Jar> <br />
+> <### ….> <br />
 
 ## Section Breakdown
 
