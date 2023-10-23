@@ -23,9 +23,9 @@ The following is a high-level overview of the markdown structure that all how-to
 ```
 # Title
 
-# Prerequisites
+## Prerequisites
 
-# Enablement
+## Enablement
 
 1. Action 1 ...
 
@@ -35,7 +35,7 @@ The following is a high-level overview of the markdown structure that all how-to
 
 N. Action N
 
-# Validate
+## Validate
 ```
 
 > :warning: If you find yourself in a situation where you have multiple smaller how-to’s in a single page, then reduce the heading sizes by one for all other headings except the title. Example: <br />
